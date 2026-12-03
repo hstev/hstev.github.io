@@ -7,6 +7,7 @@
   {
     "name": "simple-sample",
     "url": "https://hstev.github.io/simple-sample",
+    "repo": "https://github.com/hstev/simple-sample",
     "description": "A tool for enthusiast beatmakers to sample audio files."
   },
   {
@@ -17,21 +18,63 @@
   {
     "name": "browser-check",
     "url": "https://hstev.github.io/browser-check",
+    "repo": "https://github.com/hstev/browser-check",
     "description": "A tool to check the browser compatibility of a website and share the results with others."
   },
   {
     "name": "totp",
     "url": "https://hstev.github.io/totp",
+    "repo": "https://github.com/hstev/totp",
     "description": "A tool to generate TOTP codes for 2FA."
   },
   {
     "name": "todo",
-    "url": "https://hstev.github.io/hstev/todo",
+    "url": "https://hstev.github.io/todo",
+    "repo": "https://github.com/hstev/todo",
     "description": "A todo list app that I use to keep track of my tasks."
+  },
+  {
+    "name": "ascii-web-camera",
+    "url": "https://hstev.github.io/ascii-web-camera/",
+    "repo": "https://github.com/hstev/ascii-web-camera",
+    "description": "A Matrix-style webcam that swaps the image's pixels for characters in real time."
+  },
+  {
+    "name": "batalla-naval",
+    "url": "https://hstev.github.io/batalla-naval/",
+    "description": "A battleship game."
+  },
+  {
+    "name": "download",
+    "url": "https://hstev.github.io/download",
+    "description": "A download prank website."
+  },
+  {
+    "name": "stickman-cam",
+    "url": "https://hstev.github.io/stickman-cam/",
+    "description": "A stickman game you play with your webcam."
+  },
+  {
+    "name": "lorem-picxel",
+    "url": "https://hstev.github.io/lorem-picxel/",
+    "repo": "https://github.com/hstev/lorem-picxel",
+    "description": "A pixel art generator."
+  },
+  {
+    "name": "pdf-sign-lab",
+    "url": "https://hstev.github.io/pdf-sign-lab/",
+    "description": "A PDF lab for electronic signatures."
+  },
+  {
+    "name": "text-to-morse",
+    "url": "https://hstev.github.io/text-to-morse/",
+    "repo": "https://github.com/hstev/text-to-morse",
+    "description": "A text to Morse code converter."
   },
   {
     "name": "quehaypaaprender",
     "url": "https://quehaypaaprender.co",
+    "repo": "https://github.com/hstev/quehaypaaprender",
     "description": "An education platform for everyone to learn about different topics."
   }
 ]

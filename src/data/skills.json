@@ -1,1 +1,4 @@
-["Docker", "Kubernetes", "ArgoCD", "GitOps", "DevOps", "SecOps", "CI/CD"]
+{
+  "tags": ["Frontend", "Backend", "Cloud", "Docker", "Kubernetes", "Security", "Management", "Leadership"],
+  "note": "I use AI as part of my daily workflow to automate repetitive tasks and speed up research, prototyping and reviews, while every decision and line that ships stays under my judgment."
+}

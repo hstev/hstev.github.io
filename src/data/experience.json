@@ -1,6 +1,10 @@
 [
-  { "company": "LEGOPSTECH",       "role": "Software Developer",   "from": "2024-06" },
-  { "company": "Experis Colombia", "role": "Programming Analyst",  "from": "2022-07", "to": "2023-02" },
-  { "company": "Soluciones Star",  "role": "Full Stack Developer", "from": "2015-06", "to": "2022-04",
+  { "company": "LEGOPSTECH",       "role": "Software Developer",   "location": "Colombia · Remote", "from": "2024-06",
+    "detail": "Building and maintaining software products, from backend services to deployment pipelines." },
+  { "company": "GML Software",     "role": "Software Developer",   "location": "Colombia · Remote", "from": "2023-04", "to": "2024-05",
+    "detail": "Development and maintenance of web applications for clients." },
+  { "company": "Experis Colombia", "role": "Programming Analyst",  "location": "Colombia · Remote", "from": "2022-07", "to": "2023-02",
+    "detail": "Analysis, development and support of business applications for client projects." },
+  { "company": "Soluciones Star",  "role": "Full Stack Developer", "location": "Colombia · Remote", "from": "2015-06", "to": "2022-04",
     "detail": "SDLC: development, maintenance and support of software applications." }
 ]

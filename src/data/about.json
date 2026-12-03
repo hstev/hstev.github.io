@@ -1,6 +1,8 @@
 {
   "paragraphs": [
-    "I'm Harol. I like building tools for myself and then releasing them to the public.",
-    "Where I want to go is solarpunk tech: secure, open-source IoT, AI that runs on modest hardware, and old electronics rescued and given a second life. Technology that is repairable, efficient and owned by the people who use it."
+    "I'm Harol, a systems engineer from Medellín with almost 10 years writing software. I've worked across the whole development lifecycle: analysis, design, development, testing, deployment and support.",
+    "Along the way I've also backed up the infrastructure side of distributed systems and distributed transactions, so I'm as comfortable with containers and pipelines as I am with the code that runs on them.",
+    "Today I work in the electronic and digital signature niche: PDF manipulation, certificates and everything needed to make a document trustworthy.",
+    "Outside of work I'm into video games, retro tech and solarpunk. I like building tools for myself and then releasing them to the public, and I'm moving toward tech that is open, repairable, efficient and owned by the people who use it."
   ]
 }

@@ -4,11 +4,11 @@ import { bindInput } from './input.js';
 import { setupStatus } from './ui/status.js';
 import { startClock, typeGreeting } from './ui/home.js';
 import { boot } from './ui/boot.js';
-import { resetIdle } from './ui/backlight.js';
+import { resetIdle, watchActivity } from './ui/backlight.js';
 
 setupStatus();
 buildMenu();
 startClock();
 bindInput();
 render();
-boot(() => { goHome(); typeGreeting(); resetIdle(); });
+boot(() => { goHome(); typeGreeting(); resetIdle(); watchActivity(); });

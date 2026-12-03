@@ -96,3 +96,9 @@
 .tags li { padding: 0 .3em; border: 2px solid var(--ink); }
 .scroll.none { visibility: hidden; }
 
+.pagebody .plinks { display: flex; flex-wrap: wrap; gap: .5em; font-size: .8em; }
+.pagebody .plink { display: inline-flex; align-items: center; gap: .3em; }
+.pagebody .plink svg { width: 1em; height: 1em; fill: currentColor; shape-rendering: crispEdges; }
+.pagebody .plink.na { color: var(--ink-soft); }
+.pagebody .detail { font-size: .8em; }
+.pagebody .note { margin-top: .8em; padding-top: .3em; border-top: var(--px) dotted var(--ink); }
