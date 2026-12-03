@@ -72,6 +72,11 @@
     "description": "A text to Morse code converter."
   },
   {
+    "name": "webcar",
+    "url": "https://hstev.github.io/webcar",
+    "description": "A driving game you play with your mouse."
+  },
+  {
     "name": "quehaypaaprender",
     "url": "https://quehaypaaprender.co",
     "repo": "https://github.com/hstev/quehaypaaprender",
